@@ -219,19 +219,19 @@ Moves:
 ***
 
 ### Top Laner: Tak ###
-**Heatran** | Level 76  
-Ability: Flash Fire  
-Item: Leftovers
-Moves:
+**Heatran** | Level 76   
+Ability: Flash Fire   
+Item: Leftovers  
+Moves:  
 * Magma Storm
 * Flash Cannon
 * Toxic
 * Protect 
 
 **Gyarados** | Level 78  
-Ability: Moxie
+Ability: Moxie  
 Item: King's Rock  
-Moves:
+Moves:  
 * Dragon Dance
 * Waterfall
 * Bounce
