@@ -1,4 +1,3 @@
-
 ### First Gym: Philippe ###
 **Mankey** | Level 12  
 Ability: Anger Point  
@@ -23,4 +22,31 @@ Moves:
 * Swagger
 * DynamicPunch
 * Poison Jab  
+
+### Second Gym: Trevor ###
+**Pichu** | Level 18  
+Ability: Static  
+Moves:
+* Nuzzle
+* Nasty Plot
+* Thundershock
+* Disarming Voice  
+
+**Jolteon** | Level 22  
+Ability: Volt Absorb 
+Moves:
+* Agility
+* Electro Ball
+* Hidden Power [Ice]
+* Volt Switch  
+
+**Luxio** | Level 20  
+Ability: Guts  
+Moves:  
+* Facade
+* Spark
+* Bite
+* Fire Fang  
+
+
 
