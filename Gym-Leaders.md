@@ -23,6 +23,8 @@ Moves:
 * DynamicPunch
 * Poison Jab  
 
+***
+
 ### Second Gym: Trevor ###
 **Pichu** | Level 18  
 Ability: Static  
