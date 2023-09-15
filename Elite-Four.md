@@ -104,3 +104,114 @@ Moves:
 * Hydro Pump  
 
 ***
+
+### ADC: Ariel ###
+
+**Ludicolo** | Level 70  
+Ability: Swift Swim  
+Item: Life Orb  
+Moves:
+* Rain Dance
+* Giga Drain
+* Surf
+* Ice Beam  
+
+**Lurantis** | Level 72  
+Ability: Contrary    
+Moves:  
+* Leaf Storm
+* Hidden Power [Ground]  
+* Grassy Terrain
+* Weather Ball  
+
+**Snorlax** | Level 74  
+Ability: Thick Fat  
+Item: Sitrus Berry  
+Moves:
+* Belly Drum
+* Body Slam
+* Sleep Talk
+* Rest  
+
+**Kartana** | Level 75  
+Ability: Beast Boost
+Item: Life Orb      
+Moves:  
+* Knock Off
+* Smart Strike  
+* Leaf Blade
+* Swords Dance  
+
+**Rotom-Cut** | Level 72  
+Ability: Levitate  
+Item: Choice Specs
+Moves:  
+* Volt Switch
+* Leaf Storm  
+* Thunderbolt
+* Trick   
+
+**Steenee** | Level 75  
+Ability: Queenly Majesty    
+Moves:  
+* Trop Kick
+* High Jump Kick  
+* U-Turn
+* Play Rough  
+
+***
+
+### Support: Lily ###
+
+**Zoroark** | Level 74  
+Ability: Illusion  
+Item: Life Orb  
+Moves:
+* Nasty Plot
+* Burning Jealousy
+* Night Daze
+* Focus Blast  
+
+**Absol** | Level 72  
+Ability: Super Luck
+Item: Scope Lens    
+Moves:  
+* Night Slash
+* Slash  
+* Psycho Cut
+* Toxic  
+
+**Hydreigon** | Level 73  
+Ability: Levitate  
+Item: Choice Scarf  
+Moves:
+* U-Turn
+* Earth Power
+* Draco Meteor
+* Fire Blast  
+
+**Mandibuzz** | Level 74  
+Ability: Overcoat
+Item: Leftovers      
+Moves:  
+* Roost
+* Toxic  
+* Brave Bird
+* Foul Play  
+
+**Crawdaunt** | Level 77  
+Ability: Adaptability 
+Item: Mystic Water
+Moves:  
+* Crabhammer
+* Knock Off  
+* Aqua Jet
+* Swords Dance   
+
+**Spiritomb** | Level 75  
+Ability: Pressure    
+Moves:  
+* Calm Mind
+* Rest  
+* Dark Pulse
+* Psyshock  
