@@ -215,3 +215,58 @@ Moves:
 * Rest  
 * Dark Pulse
 * Psyshock  
+
+***
+
+### Top Laner: Tak ###
+**Heatran** | Level 76  
+Ability: Flash Fire  
+Item: Leftovers
+Moves:
+* Magma Storm
+* Flash Cannon
+* Toxic
+* Protect 
+
+**Gyarados** | Level 78  
+Ability: Moxie
+Item: King's Rock  
+Moves:
+* Dragon Dance
+* Waterfall
+* Bounce
+* Hyper Beam  
+
+**Torterra** | Level 77  
+Ability: Shell Armor  
+Item: Leftovers  
+Moves:  
+* Leech Seed
+* Synthesis  
+* Curse
+* Earthquake  
+
+**Aggron** | Level 78  
+Ability: Rock Head  
+Moves:  
+* Head Smash
+* Double Edge  
+* Iron Head
+* Earthquake  
+
+**Wailord** | Level 78  
+Ability: Water Veil  
+Item: Choice Scarf    
+Moves:  
+* Water Spout
+* Ice Beam  
+* Hidden Power [Electric]
+* Hydro Pump  
+
+**Latios** | Level 80  
+Ability: Pressure      
+Moves:  
+* Draco Meteor
+* Calm Mind
+* Psychic
+* Hidden Power [Fire] 
