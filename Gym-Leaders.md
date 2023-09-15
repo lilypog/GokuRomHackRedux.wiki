@@ -50,5 +50,52 @@ Moves:
 * Bite
 * Fire Fang  
 
+***
 
+### Third Gym: Naomi ###
+**Dunsparce** | Level 26  
+Ability: Serene Grace  
+Moves:
+* Glare
+* Headbutt
+* Drill Run
+* Bite  
+
+**Porygon2** | Level 24  
+Ability: Download 
+Moves:
+* Ice Beam
+* Recover
+* Discharge
+* Tri-Attack  
+
+**Delcatty** | Level 24  
+Ability: Normalize  
+Moves:  
+* Nasty Plot
+* Attract
+* Ice Beam
+* Wish  
+
+**Aipom** | Level 26  
+Ability: Skill Link  
+Moves:  
+* Fake Out
+* Fury Swipes
+* Fire Punch
+* Ice Punch  
+
+***
+
+### Fourth Gym: Maokai
+
+***
+
+### Fifth Gym: Kass  
+**?**
+
+***
+
+### Sixth Gym: Kirry  
+**
 
