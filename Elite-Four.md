@@ -248,6 +248,7 @@ Moves:
 
 **Aggron** | Level 78  
 Ability: Rock Head  
+Item: Life Orb  
 Moves:  
 * Head Smash
 * Double Edge  
@@ -264,7 +265,8 @@ Moves:
 * Hydro Pump  
 
 **Latios** | Level 80  
-Ability: Pressure      
+Ability: Pressure    
+Item: Soul Dew   
 Moves:  
 * Draco Meteor
 * Calm Mind
