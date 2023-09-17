@@ -1,5 +1,7 @@
-### Type Changes  
+## Type Changes  
 * Ice > Water  
+
+## Pokemon  
 
 ### Poliwag  
 * Evolves into Poliwhirl at level 15  
