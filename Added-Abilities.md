@@ -1,3 +1,3 @@
 ### Relentless  
 Jax only  
-_Every third consecutive attack deals increased damage.  _
+_Every third consecutive attack deals increased damage._
