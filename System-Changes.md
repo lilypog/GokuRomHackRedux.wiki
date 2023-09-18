@@ -25,5 +25,8 @@
 * Evolves into Vanilluxe at level 34  
 
 ### Vanilluxe  
-* Guaranteed to have Snow Warning
+* Guaranteed to have Snow Warning  
+
+### Slugma  
+* Changed stats from HP40,ATK40,DEF40,SPD20,SPATK70,SPDEF40 to HP80,ATK40,DEF80,SPD35,SPATK110,SPDEF100
 
